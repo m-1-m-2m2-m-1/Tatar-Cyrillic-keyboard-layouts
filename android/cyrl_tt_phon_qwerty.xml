@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<keyboard name="Татарча (фонетик)" script="cyrillic">
+  <row>
+    <key c="ө"/>
+    <key c="ы"/>
+    <key c="ң"/>
+    <key c="ш" se="щ"/>
+    <key c="ч"/>
+    <key c="ь" se="ъ"/>
+  </row>
+  <row>
+    <key c="ә" ne="1"/>
+    <key c="ү" ne="2"/>
+    <key c="е" se="э" ne="3"/>
+    <key c="р" se="я" ne="4"/>
+    <key c="т" se="ц" ne="5"/>
+    <key c="й" se="ю" ne="6"/>
+    <key c="у" ne="7"/>
+    <key c="и" ne="8"/>
+    <key c="о" ne="9"/>
+    <key c="п" ne="0"/>
+  </row>
+  <row>
+    <key c="а"/>
+    <key c="с"/>
+    <key c="д"/>
+    <key c="ф"/>
+    <key c="г"/>
+    <key c="һ"/>
+    <key c="ж"/>
+    <key c="к"/>
+    <key c="л"/>
+  </row>
+  <row>
+    <key width="1.5" c="shift" ne="loc capslock"/>
+    <key c="з"/>
+    <key c="х"/>
+    <key c="җ"/>
+    <key c="в" se="ё"/>
+    <key c="б"/>
+    <key c="н"/>
+    <key c="м"/>
+    <key width="1.5" c="backspace" ne="delete"/>
+  </row>
+</keyboard>
