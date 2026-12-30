@@ -1,0 +1,58 @@
+// Zamanälif-2 (татар латин графикасы). AltGr = уң Alt
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+  name[Group1] = "Tatar (Zamanalif-2)";
+
+  // буквы
+  key <AD01> { type[Group1] = "ALPHABETIC", [ q, Q ] };
+  key <AD02> { type[Group1] = "ALPHABETIC", [ w, W ] };
+  key <AD03> { type[Group1] = "ALPHABETIC", [ e, E ] };
+  key <AD04> { type[Group1] = "ALPHABETIC", [ r, R ] };
+  key <AD05> { type[Group1] = "ALPHABETIC", [ t, T ] };
+  key <AD06> { type[Group1] = "ALPHABETIC", [ y, Y ] };
+  key <AD07> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ u, U, udiaeresis, Udiaeresis ] };  // u ü
+  key <AD08> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ i, Iabovedot, idotless, I ] };  // i ı
+  key <AD09> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ o, O, odiaeresis, Odiaeresis ] };  // o ö
+  key <AD10> { type[Group1] = "ALPHABETIC", [ p, P ] };
+  key <AC01> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ a, A, adiaeresis, Adiaeresis ] };  // a ä
+  key <AC02> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ s, S, scedilla, Scedilla ] };  // s ş
+  key <AC03> { type[Group1] = "ALPHABETIC", [ d, D ] };
+  key <AC04> { type[Group1] = "ALPHABETIC", [ f, F ] };
+  key <AC05> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ g, G, gbreve, Gbreve ] };  // g ğ
+  key <AC06> { type[Group1] = "ALPHABETIC", [ h, H ] };
+  key <AC07> { type[Group1] = "ALPHABETIC", [ j, J ] };
+  key <AC08> { type[Group1] = "ALPHABETIC", [ k, K ] };
+  key <AC09> { type[Group1] = "ALPHABETIC", [ l, L ] };
+  key <AB01> { type[Group1] = "ALPHABETIC", [ z, Z ] };
+  key <AB02> { type[Group1] = "ALPHABETIC", [ x, X ] };
+  key <AB03> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ c, C, ccedilla, Ccedilla ] };  // c ç
+  key <AB04> { type[Group1] = "ALPHABETIC", [ v, V ] };
+  key <AB05> { type[Group1] = "ALPHABETIC", [ b, B ] };
+  key <AB06> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ n, N, ntilde, Ntilde ] };  // n ñ
+  key <AB07> { type[Group1] = "ALPHABETIC", [ m, M ] };
+
+  // цифры и знаки
+  key <TLDE> { [ grave, asciitilde ] };
+  key <AE01> { [ 1, exclam ] };
+  key <AE02> { [ 2, at ] };
+  key <AE03> { [ 3, numbersign, numerosign ] };
+  key <AE04> { [ 4, dollar, U20AE ] };
+  key <AE05> { [ 5, percent, EuroSign ] };
+  key <AE06> { [ 6, asciicircum, U20BD ] };
+  key <AE07> { [ 7, ampersand ] };
+  key <AE08> { [ 8, asterisk ] };
+  key <AE09> { [ 9, parenleft ] };
+  key <AE10> { [ 0, parenright, degree ] };
+  key <AE11> { [ minus, underscore, emdash, endash ] };
+  key <AE12> { [ equal, plus, multiply, plusminus ] };
+  key <AD11> { [ bracketleft, braceleft, guillemotleft ] };
+  key <AD12> { [ bracketright, braceright, guillemotright ] };
+  key <AC10> { [ semicolon, colon ] };
+  key <AC11> { [ apostrophe, quotedbl, rightsinglequotemark ] };
+  key <BKSL> { [ backslash, bar ] };
+  key <AB08> { [ comma, less, doublelowquotemark ] };
+  key <AB09> { [ period, greater, ellipsis ] };
+  key <AB10> { [ slash, question ] };
+
+  include "level3(ralt_switch)"
+};
