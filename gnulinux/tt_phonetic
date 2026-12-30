@@ -1,4 +1,4 @@
-// Татар фонетик төймәсар урынлашуы. AltGr = правый Alt
+// // Татар теленең авазлы тоймәсар урынлашуы  (QWERTY) AltGr = уң Alt
 default partial alphanumeric_keys
 xkb_symbols "basic" {
   name[Group1] = "Tatar (phonetic)";
