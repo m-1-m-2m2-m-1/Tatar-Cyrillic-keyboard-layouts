@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<keyboard name="Монгол + Татар (mn_tt)" script="cyrillic">
+  <row>
+    <key c="1" sw="!" s="¹" />
+    <key c="2" sw="&quot;" s="²" />
+    <key c="3" sw="№" s="³" />
+    <key c="4" sw=";" s="⁴" />
+    <key c="5" sw="%" s="‰" />
+    <key c="6" sw=":" s="°" />
+    <key c="7" sw="\?" s="≈" />
+    <key c="8" sw="*" s="×" />
+    <key c="9" sw="(" s="[" />
+    <key c="0" sw=")" s="]" />
+    <key c="е" sw="_" s="—" />
+    <key c="щ" sw="+" s="±" />
+  </row>
+  <row>
+    <key c="ф" sw="\@" s="©" />
+    <key c="ц" sw="\#" s="®" />
+    <key c="у" se="ү" sw="$" s="€" />
+    <key c="ж" se="җ" sw="&amp;" s="₮" />
+    <key c="э" sw="-" s="₽" />
+    <key c="н" se="ң" sw="=" s="≠" />
+    <key c="г" sw="/" s="÷" />
+    <key c="ш" sw="{" s="≤" />
+    <key c="ү" sw="}" s="≥" />
+    <key c="з" sw="|" s="¦" />
+    <key c="к" sw="&lt;" s="‹" />
+    <key c="ъ" sw="&gt;" s="›" />
+  </row>
+  <row>
+    <key c="й" sw="~" s="™" />
+    <key c="ы" sw="`" s="´" />
+    <key c="б" sw="^" s="•" />
+    <key c="ө" sw="'" s="’" />
+    <key c="а" se="ә" sw="\\" s="√" />
+    <key c="х" se="һ" sw="." s="…" />
+    <key c="р" sw="," s="·" />
+    <key c="о" se="ө" sw="«" s="„" />
+    <key c="л" sw="»" s="‘" />
+    <key c="д" sw="“" s="§" />
+    <key c="п" sw="”" s="¶" />
+  </row>
+  <row>
+    <key c="shift" ne="loc capslock" width="1.0" />
+    <key c="я" width="1.0" />
+    <key c="ч" width="1.0" />
+    <key c="ё" width="1.0" />
+    <key c="с" width="1.0" />
+    <key c="м" width="1.0" />
+    <key c="и" width="1.0" />
+    <key c="т" width="1.0" />
+    <key c="ь" width="1.0" />
+    <key c="в" width="1.0" />
+    <key c="ю" width="1.0" />
+    <key c="backspace" ne="delete" width="1.0" />
+  </row>
+</keyboard>
