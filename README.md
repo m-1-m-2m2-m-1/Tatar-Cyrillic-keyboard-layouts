@@ -1,8 +1,8 @@
 # Tatar keyboard layouts
 
-*Татар клавиатурасы раскладкалары: GNU/Linux (X.org) һәм Android өчен.*
+*Татар теленең төймәсар урынлашуы: GNU/Linux (X.org) һәм Android өчен.*
 
-## Layouts / Раскладкалар
+## Layouts / Урынлашуы
 
 | X.org | Android | Description | Аңлатма |
 |---|---|---|---|
