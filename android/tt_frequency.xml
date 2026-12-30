@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<keyboard name="Татарча (tt_frequency)" script="cyrillic">
+  <row>
+    <key c="ө" ne="1" sw="!" s="¹" />
+    <key c="о" ne="2" sw="&quot;" s="²" />
+    <key c="ү" ne="3" sw="№" s="³" />
+    <key c="у" ne="4" sw=";" s="⁴" />
+    <key c="я" ne="5" sw="%" s="‰" />
+    <key c="п" ne="6" sw=":" s="°" />
+    <key c="г" ne="7" sw="\?" s="≈" />
+    <key c="с" ne="8" sw="*" s="×" />
+    <key c="б" ne="9" sw="(" s="÷" />
+    <key c="ш" se="щ" ne="0" sw=")" s="±" />
+    <key c="з" ne="-" sw="_" s="¶" />
+    <key c="ч" se="ц" ne="=" sw="+" s="§" />
+  </row>
+  <row>
+    <key c="ы" sw="\@" s="©" />
+    <key c="ә" sw="\#" s="®" />
+    <key c="д" sw="$" s="€" />
+    <key c="а" sw="&amp;" s="₮" />
+    <key c="и" sw="-" s="₽" />
+    <key c="е" se="ё" sw="=" s="≠" />
+    <key c="н" sw="/" s="¤" />
+    <key c="р" sw="[" s="≤" />
+    <key c="л" sw="]" s="≥" />
+    <key c="т" sw="{" s="¦" />
+    <key c="к" se="," sw="}" s="‹" />
+    <key c="м" se="." sw="|" s="›" />
+  </row>
+  <row>
+    <key width="1.25" c="shift" ne="loc capslock" />
+    <key c="э" sw="«" s="„" />
+    <key c="ю" sw="»" s="“" />
+    <key c="ь" se="ъ" sw="—" s="–" />
+    <key c="ф" sw="&lt;" s="•" />
+    <key c="һ" se="ж" sw="&gt;" s="’" />
+    <key c="җ" sw="'" s="‘" />
+    <key c="й" sw="`" s="”" />
+    <key c="ң" sw="^" s="·" />
+    <key c="в" sw="~" s="→" />
+    <key c="х" sw="\\" s="←" se="…" />
+    <key width="1.25" c="backspace" ne="delete" />
+  </row>
+</keyboard>
