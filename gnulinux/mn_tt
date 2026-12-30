@@ -1,1 +1,63 @@
-hd
+// Монгол төймәсар урынлашуы + татар хәрефләре AltGr (уң Alt) басмак белән
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+  name[Group1] = "Mongolian (Tatar letters)";
+
+  key <TLDE> { [ equal, plus, degree ] };
+  key <AE01> { [ 1, numerosign, multiply ] };
+  key <AE02> { [ 2, minus, division ] };
+  key <AE03> { [ 3, quotedbl, plusminus ] };
+  key <AE04> { [ 4, U20ae, notsign ] };
+  key <AE05> { [ 5, colon, EuroSign ] };
+  key <AE06> { [ 6, period, notequal ] };
+  key <AE07> { [ 7, underscore, ampersand ] };
+  key <AE08> { [ 8, comma, asterisk ] };
+  key <AE09> { [ 9, percent, bracketleft ] };
+  key <AE10> { [ 0, question, bracketright ] };
+  key <AE11> { [ Cyrillic_ie, Cyrillic_IE, X ] };  // е Е
+  key <AE12> { [ Cyrillic_shcha, Cyrillic_SHCHA, L ] };  // щ Щ
+  key <AD01> { [ Cyrillic_ef, Cyrillic_EF, apostrophe ] };  // ф Ф
+  key <AD02> { [ Cyrillic_tse, Cyrillic_TSE, grave ] };  // ц Ц
+  key <AD03> { type[Group1] = "FOUR_LEVEL_ALPHABETIC",
+    [ Cyrillic_u,   Cyrillic_U,   Cyrillic_u_straight,    Cyrillic_U_straight ] };    // у -> ү
+  key <AD04> { type[Group1] = "FOUR_LEVEL_ALPHABETIC",
+    [ Cyrillic_zhe, Cyrillic_ZHE, Cyrillic_zhe_descender, Cyrillic_ZHE_descender ] }; // ж -> җ
+  key <AD05> { [ Cyrillic_e, Cyrillic_E, trademark ] };  // э Э
+  key <AD06> { type[Group1] = "FOUR_LEVEL_ALPHABETIC",
+    [ Cyrillic_en,  Cyrillic_EN,  Cyrillic_en_descender,  Cyrillic_EN_descender ] };  // н -> ң
+  key <AD07> { [ Cyrillic_ghe, Cyrillic_GHE, doublelowquotemark ] };  // г Г
+  key <AD08> { [ Cyrillic_sha, Cyrillic_SHA, leftdoublequotemark ] };  // ш Ш
+  key <AD09> { [ Cyrillic_u_straight,Cyrillic_U_straight,rightdoublequotemark] };  // ү Ү
+  key <AD10> { [ Cyrillic_ze, Cyrillic_ZE, NoSymbol ] };  // з З
+  key <AD11> { [ Cyrillic_ka, Cyrillic_KA, braceleft ] };  // к К
+  key <AD12> { [ Cyrillic_hardsign, Cyrillic_HARDSIGN, braceright ] };  // ъ Ъ
+  key <AC01> { [ Cyrillic_shorti, Cyrillic_SHORTI, mu ] };  // й Й
+  key <AC02> { [ Cyrillic_yeru, Cyrillic_YERU, sterling ] };  // ы Ы
+  key <AC03> { [ Cyrillic_be, Cyrillic_BE, dollar ] };  // б Б
+  key <AC04> { [ Cyrillic_o_bar, Cyrillic_O_bar, rightdoublequotemark ] };  // ө Ө
+  key <AC05> { type[Group1] = "FOUR_LEVEL_ALPHABETIC",
+    [ Cyrillic_a,   Cyrillic_A,   Cyrillic_schwa,         Cyrillic_SCHWA ] };         // а -> ә
+  key <AC06> { type[Group1] = "FOUR_LEVEL_ALPHABETIC",
+    [ Cyrillic_ha,  Cyrillic_HA,  Cyrillic_shha,          Cyrillic_SHHA ] };          // х -> һ
+  key <AC07> { [ Cyrillic_er, Cyrillic_ER, Cyrillic_e ] };  // р Р
+  key <AC08> { type[Group1] = "FOUR_LEVEL_ALPHABETIC",
+    [ Cyrillic_o,   Cyrillic_O,   Cyrillic_o_bar,         Cyrillic_O_bar ] };         // о -> ө
+  key <AC09> { [ Cyrillic_el, Cyrillic_EL, numerosign ] };  // л Л
+  key <AC10> { [ Cyrillic_de, Cyrillic_DE, section ] };  // д Д
+  key <AC11> { [ Cyrillic_pe, Cyrillic_PE, ellipsis ] };  // п П
+  key <BKSL> { [ exclam, bar, bar ] };
+  key <LSGT> { [ parenleft, parenright, NoSymbol ] };
+  key <AB01> { [ Cyrillic_ya, Cyrillic_YA, emdash ] };  // я Я
+  key <AB02> { [ Cyrillic_che, Cyrillic_CHE, endash ] };  // ч Ч
+  key <AB03> { [ Cyrillic_io, Cyrillic_IO, copyright ] };  // ё Ё
+  key <AB04> { [ Cyrillic_es, Cyrillic_ES, NoSymbol ] };  // с С
+  key <AB05> { [ Cyrillic_em, Cyrillic_EM, NoSymbol ] };  // м М
+  key <AB06> { [ Cyrillic_i, Cyrillic_I, less ] };  // и И
+  key <AB07> { [ Cyrillic_te, Cyrillic_TE, greater ] };  // т Т
+  key <AB08> { [ Cyrillic_softsign, Cyrillic_SOFTSIGN, guillemotleft ] };  // ь Ь
+  key <AB09> { [ Cyrillic_ve, Cyrillic_VE, guillemotright ] };  // в В
+  key <AB10> { [ Cyrillic_yu, Cyrillic_YU, backslash ] };  // ю Ю
+  key <SPCE> { [ space, space, nobreakspace ] };
+
+  include "level3(ralt_switch)"  // уң Alt = AltGr (хәрефләре кермәгән)
+};
