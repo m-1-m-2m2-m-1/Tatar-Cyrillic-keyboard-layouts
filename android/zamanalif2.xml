@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<keyboard name="Zamanälif-2" script="latin">
+  <modmap>
+    <shift a="i" b="İ" />
+  </modmap>
+  <row>
+    <key c="q" ne="1" sw="!" s="~" />
+    <key c="w" ne="2" sw="&quot;" s="^" />
+    <key c="e" ne="3" sw="№" s="`" />
+    <key c="r" ne="4" sw=";" s="'" />
+    <key c="t" ne="5" sw="%" s="\\" />
+    <key c="y" ne="6" sw=":" s="°" />
+    <key c="u" se="ü" ne="7" sw="\?" s="«" />
+    <key c="i" se="ı" ne="8" sw="*" s="»" />
+    <key c="o" se="ö" ne="9" sw="(" s="„" />
+    <key c="p" ne="0" sw=")" s="“" />
+  </row>
+  <row>
+    <key c="a" se="ä" sw="\@" s="€" shift="0.5" />
+    <key c="s" se="ş" sw="\#" s="₮" />
+    <key c="d" sw="$" s="₽" />
+    <key c="f" sw="&amp;" s="©" />
+    <key c="g" se="ğ" sw="-" s="®" />
+    <key c="h" sw="=" s="…" />
+    <key c="j" sw="/" s="—" />
+    <key c="k" sw="+" s="–" />
+    <key c="l" sw="_" s="•" />
+  </row>
+  <row>
+    <key width="1.5" c="shift" ne="loc capslock" />
+    <key c="z" sw="[" s="≤" />
+    <key c="x" sw="]" s="≥" />
+    <key c="c" se="ç" sw="{" s="≠" />
+    <key c="v" sw="}" s="±" />
+    <key c="b" sw="&lt;" s="," />
+    <key c="n" se="ñ" sw="&gt;" s="." />
+    <key c="m" sw="|" s="’" />
+    <key width="1.5" c="backspace" ne="delete" />
+  </row>
+</keyboard>
