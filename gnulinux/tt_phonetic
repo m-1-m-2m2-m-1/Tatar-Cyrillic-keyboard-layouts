@@ -1,0 +1,58 @@
+// Татар фонетик төймәсар урынлашуы. AltGr = правый Alt
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+  name[Group1] = "Tatar (phonetic)";
+
+  // буквы
+  key <AD01> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_softsign, Cyrillic_SOFTSIGN, Cyrillic_hardsign, Cyrillic_HARDSIGN ] };  // ь ъ
+  key <AD02> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_u_straight, Cyrillic_U_straight, Cyrillic_shcha, Cyrillic_SHCHA ] };  // ү щ
+  key <AD03> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_ie, Cyrillic_IE, Cyrillic_e, Cyrillic_E ] };  // е э
+  key <AD04> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_er, Cyrillic_ER, Cyrillic_ya, Cyrillic_YA ] };  // р я
+  key <AD05> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_te, Cyrillic_TE, Cyrillic_tse, Cyrillic_TSE ] };  // т ц
+  key <AD06> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_shorti, Cyrillic_SHORTI, Cyrillic_yu, Cyrillic_YU ] };  // й ю
+  key <AD07> { type[Group1] = "ALPHABETIC", [ Cyrillic_u, Cyrillic_U ] };  // у
+  key <AD08> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_i, Cyrillic_I, Cyrillic_yeru, Cyrillic_YERU ] };  // и ы
+  key <AD09> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_o, Cyrillic_O, Cyrillic_o_bar, Cyrillic_O_bar ] };  // о ө
+  key <AD10> { type[Group1] = "ALPHABETIC", [ Cyrillic_pe, Cyrillic_PE ] };  // п
+  key <AC01> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_a, Cyrillic_A, Cyrillic_schwa, Cyrillic_SCHWA ] };  // а ә
+  key <AC02> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_es, Cyrillic_ES, Cyrillic_sha, Cyrillic_SHA ] };  // с ш
+  key <AC03> { type[Group1] = "ALPHABETIC", [ Cyrillic_de, Cyrillic_DE ] };  // д
+  key <AC04> { type[Group1] = "ALPHABETIC", [ Cyrillic_ef, Cyrillic_EF ] };  // ф
+  key <AC05> { type[Group1] = "ALPHABETIC", [ Cyrillic_ghe, Cyrillic_GHE ] };  // г
+  key <AC06> { type[Group1] = "ALPHABETIC", [ Cyrillic_shha, Cyrillic_SHHA ] };  // һ
+  key <AC07> { type[Group1] = "ALPHABETIC", [ Cyrillic_zhe, Cyrillic_ZHE ] };  // ж
+  key <AC08> { type[Group1] = "ALPHABETIC", [ Cyrillic_ka, Cyrillic_KA ] };  // к
+  key <AC09> { type[Group1] = "ALPHABETIC", [ Cyrillic_el, Cyrillic_EL ] };  // л
+  key <AB01> { type[Group1] = "ALPHABETIC", [ Cyrillic_ze, Cyrillic_ZE ] };  // з
+  key <AB02> { type[Group1] = "ALPHABETIC", [ Cyrillic_ha, Cyrillic_HA ] };  // х
+  key <AB03> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_zhe_descender, Cyrillic_ZHE_descender, Cyrillic_che, Cyrillic_CHE ] };  // җ ч
+  key <AB04> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_ve, Cyrillic_VE, Cyrillic_io, Cyrillic_IO ] };  // в ё
+  key <AB05> { type[Group1] = "ALPHABETIC", [ Cyrillic_be, Cyrillic_BE ] };  // б
+  key <AB06> { type[Group1] = "FOUR_LEVEL_ALPHABETIC", [ Cyrillic_en, Cyrillic_EN, Cyrillic_en_descender, Cyrillic_EN_descender ] };  // н ң
+  key <AB07> { type[Group1] = "ALPHABETIC", [ Cyrillic_em, Cyrillic_EM ] };  // м
+
+  // саннар вә билгеләр
+  key <TLDE> { [ grave, asciitilde ] };
+  key <AE01> { [ 1, exclam, at ] };
+  key <AE02> { [ 2, quotedbl, numbersign ] };
+  key <AE03> { [ 3, numerosign, dollar ] };
+  key <AE04> { [ 4, semicolon, U20AE ] };
+  key <AE05> { [ 5, percent, EuroSign ] };
+  key <AE06> { [ 6, colon, asciicircum ] };
+  key <AE07> { [ 7, question, ampersand ] };
+  key <AE08> { [ 8, asterisk, U20BD ] };
+  key <AE09> { [ 9, parenleft, degree ] };
+  key <AE10> { [ 0, parenright ] };
+  key <AE11> { [ minus, underscore, emdash ] };
+  key <AE12> { [ equal, plus, multiply ] };
+  key <AD11> { [ bracketleft, braceleft, guillemotleft ] };
+  key <AD12> { [ bracketright, braceright, guillemotright ] };
+  key <AC10> { [ semicolon, colon ] };
+  key <AC11> { [ apostrophe, quotedbl ] };
+  key <BKSL> { [ backslash, bar ] };
+  key <AB08> { [ comma, less ] };
+  key <AB09> { [ period, greater, ellipsis ] };
+  key <AB10> { [ slash, question ] };
+
+  include "level3(ralt_switch)"
+};
